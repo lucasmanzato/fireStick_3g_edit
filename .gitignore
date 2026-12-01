@@ -1,0 +1,11 @@
+# build output
+overlay/out/
+
+# signing key: personal, never commit (build.ps1 creates one if missing)
+*.keystore
+
+# per-device data (package lists of this stick)
+backup/
+
+# scratch screenshots
+/*.png

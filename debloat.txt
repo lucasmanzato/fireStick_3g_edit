@@ -1,0 +1,57 @@
+# Pacotes desativados pelo apply.ps1 (pm disable-user = reversível, nada é apagado).
+# Comente uma linha com # pra manter o pacote. restore.ps1 reativa tudo daqui.
+# Fire TV Stick 3ª geração, Fire OS 7.7.1.8.
+# NÃO mexe em: home da Amazon (protegida), Prime Video (com.amazon.firebat), Appstore (venezia),
+# Alexa / pesquisa por voz (vizzini, alexa*), controle (blepa, bluetooth), teclado (tv.ime),
+# espelhamento (cast.sink), Configurações, nem nenhum app seu.
+
+# Anúncios e rastreamento
+com.amazon.kso.blackbird
+# com.amazon.ftvads.deeplinking   (protegido pela Amazon: não deixa desativar)
+com.amazon.hybridadidservice
+com.amazon.tv.acr
+com.amazon.shoptv.client
+com.amazon.shoptv.firetv.client
+
+# Telemetria
+# com.amazon.device.crashmanager   (protegido pela Amazon: não deixa desativar)
+# com.amazon.device.logmanager   (protegido pela Amazon: não deixa desativar)
+com.amazon.tv.fw.metrics
+com.amazon.wirelessmetrics.service
+com.amazon.dp.logger
+com.amazon.neo.minerva
+com.amazon.neo.minerva.logcat
+
+# Home: trailers que tocam sozinhos e recomendações
+com.amazon.sneakpeek
+com.amazon.media.recommendations
+
+# Áudio multi-ambiente (Echo) e configurar aparelhos Echo/Matter pelo Fire TV
+com.amazon.whad
+com.amazon.whasettings
+com.amazon.wha.mediabrowserservice
+com.amazon.whisperjoin.middleware.np
+com.amazon.tv.ffsprovisioneeclient
+com.amazon.tv.matter
+com.amazon.tv.mattercohost
+
+# Coisas da Amazon que quase ninguém usa
+com.amazon.tahoe
+com.amazon.bueller.photos
+com.amazon.bueller.music
+com.amazon.gamehub
+com.amazon.minitv.android.app
+com.amazon.ods.kindleconnect
+com.amazon.tv.website_launcher
+com.amazon.tv.easyupgrade
+com.amazon.tv.releasenotes
+com.amazon.storm.lightning.tutorial
+com.amazon.tmm.tutorial
+com.android.printspooler
+
+# Protetor de tela com fotos da Amazon (baixa imagens quando a TV fica parada)
+com.amazon.ftv.screensaver
+
+# Atualização de sistema: mantida ativa (descomente pra desativar)
+# com.amazon.device.software.ota
+# com.amazon.tv.forcedotaupdater.v2
